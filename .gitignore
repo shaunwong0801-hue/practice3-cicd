@@ -9,3 +9,4 @@ modules/lambda/build/
 # Never commit secrets or personal files
 photos/
 .env
+__pycache__/
