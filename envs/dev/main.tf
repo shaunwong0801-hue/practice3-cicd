@@ -12,7 +12,7 @@ provider "aws" {
 }
 
 locals {
-    anz = ["${var.region}a", "${var.region}b"]
+    azs = ["${var.region}a", "${var.region}b"]
 }
 
 module "vpc" {
@@ -21,7 +21,7 @@ module "vpc" {
     env         = var.env
     project     = var.project
     vpc_cidr    = var.vpc_cidr
-    azs        = local.anz
+    azs        = local.azs
     region     = var.region
     subnet_cidrs = var.subnet_cidrs
 
